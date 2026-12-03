@@ -11,7 +11,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Swapna Sonu Fin Talks – Official Website | Telugu Stock Market Courses & eBooks</title>
-<meta name="description" content="Swapna Sonu Fin Talks official website – Telugu stock market education by Bukka Naga Swapna. AI Stock Market Masterclass, Candlestick Mastery, The Trader's Mindset Mastery courses and Telugu eBooks. Educational purpose only.">
+<meta name="description" content="Swapna Sonu Fin Talks official website – Telugu stock market education by Bukka Naga Swapna. Options Brahmastra eBook, AI Stock Market Masterclass, Candlestick Mastery, The Trader's Mindset Mastery courses and Telugu eBooks. Educational purpose only.">
 <meta name="keywords" content="Swapna Sonu Fin Talks, SwapnaSonuFinTalks, Swapna Sonu Creations, Telugu stock market course, stock market in Telugu, Candlestick Mastery Telugu, Trading psychology Telugu, AI stock market Telugu">
 <meta name="author" content="Bukka Naga Swapna">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -201,7 +201,8 @@
 
   /* ---------- PRODUCTS ---------- */
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;max-width:1000px;margin:0 auto}
-  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .grid > .card:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc(50% - 15px)}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}.grid > .card:last-child:nth-child(odd){width:auto}}
   .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
         display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
   .card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .35s;
@@ -321,6 +322,19 @@
         <div class="thumb">
           <span class="badge">SuperProfile</span>
           <span class="badge new">NEW</span>
+          <img src="ebooks/image.png" alt="Options Brahmastra – Complete Options Trading Guide in Telugu eBook" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+          <div class="ph">Options Brahmastra<br>Telugu eBook</div>
+        </div>
+        <div class="card-body">
+          <span class="type">eBook</span>
+          <h3>Options Brahmastra – Complete Options Trading Guide in Telugu</h3>
+          <p class="te">తెలుగులో ఆప్షన్స్ ట్రేడింగ్ – బేసిక్స్ నుండి ప్రొఫెషనల్ కాన్సెప్ట్స్ వరకు. 45 చాప్టర్స్, 22 స్ట్రాటజీస్, Greeks & IV, రిస్క్ మేనేజ్‌మెంట్ & ట్రేడింగ్ సైకాలజీ.</p>
+          <a class="btn btn-primary" href="https://superprofile.bio/vp/options-brahmastra-ebook" target="_blank" rel="noopener">Buy the eBook →</a>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="thumb">
+          <span class="badge">SuperProfile</span>
           <img src="image.png" alt="AI Stock Market Masterclass in Telugu" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
           <div class="ph">AI Stock Market<br>Masterclass</div>
         </div>
