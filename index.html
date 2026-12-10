@@ -214,6 +214,11 @@
   .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
   .card:hover .thumb img{transform:scale(1.06)}
   .badge.new{left:auto;right:12px;background:linear-gradient(90deg,var(--orange),var(--orange2));border:none}
+  .subhead{display:flex;align-items:center;gap:14px;max-width:1000px;margin:10px auto 22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .subhead .sh-ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:rgba(245,130,32,.12)}
+  .subhead h3{font-size:1.4rem;font-weight:800}
+  .subhead p{color:var(--muted);font-size:.95rem}
+  .grid + .subhead{margin-top:56px}
   .thumb .ph{display:none;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:20px;font-weight:700;font-size:1.2rem;color:var(--orange)}
   .thumb.noimg .ph{display:flex}
   .badge{position:absolute;top:12px;left:12px;z-index:2;font-size:.72rem;font-weight:600;padding:5px 11px;border-radius:99px;
@@ -269,7 +274,8 @@
     <a href="#" class="brand"><img src="images/logo.png" alt="Swapna Sonu Fin Talks logo">Swapna Sonu <span>Fin Talks</span></a>
     <div class="nav-right">
       <nav class="nav-links">
-        <a href="#products">Courses & eBooks</a>
+        <a href="#courses">Courses</a>
+        <a href="#ebooks">eBooks</a>
         <a href="#follow">Follow Us</a>
         <a href="#disclaimer">Disclaimer</a>
       </nav>
@@ -317,6 +323,7 @@
       <p class="te">ప్రస్తుతం అందుబాటులో ఉన్న మా డిజిటల్ ప్రొడక్ట్స్</p>
     </div>
 
+    <div class="subhead reveal" id="courses"><span class="sh-ico">🎓</span><div><h3>Video Courses</h3><p class="te">తెలుగులో step-by-step వీడియో కోర్సులు</p></div></div>
     <div class="grid">
       <div class="card reveal">
         <div class="thumb">
@@ -330,19 +337,6 @@
           <h3>Options Trading Mastery in Telugu – Complete Zero to Pro Blueprint</h3>
           <p class="te">ఆప్షన్స్ ట్రేడింగ్ బేసిక్స్ నుండి అడ్వాన్స్‌డ్ వరకు — Greeks, Option Chain, 22 స్ట్రాటజీస్, ప్రాక్టికల్ ట్రేడింగ్ పూర్తిగా తెలుగులో నేర్చుకోండి.</p>
           <a class="btn btn-primary" href="https://superprofile.bio/course/Options-Trading-Mastery-in-Telugu" target="_blank" rel="noopener">Get the Course →</a>
-        </div>
-      </div>
-      <div class="card reveal">
-        <div class="thumb">
-          <span class="badge">SuperProfile</span>
-          <img src="ebooks/image.png" alt="Options Brahmastra – Complete Options Trading Guide in Telugu eBook" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
-          <div class="ph">Options Brahmastra<br>Telugu eBook</div>
-        </div>
-        <div class="card-body">
-          <span class="type">eBook</span>
-          <h3>Options Brahmastra – Complete Options Trading Guide in Telugu</h3>
-          <p class="te">తెలుగులో ఆప్షన్స్ ట్రేడింగ్ – బేసిక్స్ నుండి ప్రొఫెషనల్ కాన్సెప్ట్స్ వరకు. 45 చాప్టర్స్, 22 స్ట్రాటజీస్, Greeks & IV, రిస్క్ మేనేజ్‌మెంట్ & ట్రేడింగ్ సైకాలజీ.</p>
-          <a class="btn btn-primary" href="https://superprofile.bio/vp/options-brahmastra-ebook" target="_blank" rel="noopener">Buy the eBook →</a>
         </div>
       </div>
       <div class="card reveal">
@@ -371,7 +365,6 @@
           <a class="btn btn-primary" href="https://www.udemy.com/course/candlestick-mastery-course-in-telugu/?couponCode=SWAPNASONU" target="_blank" rel="noopener">Enroll on Udemy →</a>
         </div>
       </div>
-
       <div class="card reveal">
         <div class="thumb">
           <span class="badge">SuperProfile</span>
@@ -385,7 +378,23 @@
           <a class="btn btn-primary" href="https://superprofile.bio/course/TheTradersMindsetMastery" target="_blank" rel="noopener">Get the Course →</a>
         </div>
       </div>
+    </div>
 
+    <div class="subhead reveal" id="ebooks"><span class="sh-ico">📚</span><div><h3>eBooks</h3><p class="te">తెలుగు స్టాక్ మార్కెట్ eBooks</p></div></div>
+    <div class="grid">
+      <div class="card reveal">
+        <div class="thumb">
+          <span class="badge">SuperProfile</span>
+          <img src="ebooks/image.png" alt="Options Brahmastra – Complete Options Trading Guide in Telugu eBook" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+          <div class="ph">Options Brahmastra<br>Telugu eBook</div>
+        </div>
+        <div class="card-body">
+          <span class="type">eBook</span>
+          <h3>Options Brahmastra – Complete Options Trading Guide in Telugu</h3>
+          <p class="te">తెలుగులో ఆప్షన్స్ ట్రేడింగ్ – బేసిక్స్ నుండి ప్రొఫెషనల్ కాన్సెప్ట్స్ వరకు. 45 చాప్టర్స్, 22 స్ట్రాటజీస్, Greeks & IV, రిస్క్ మేనేజ్‌మెంట్ & ట్రేడింగ్ సైకాలజీ.</p>
+          <a class="btn btn-primary" href="https://superprofile.bio/vp/options-brahmastra-ebook" target="_blank" rel="noopener">Buy the eBook →</a>
+        </div>
+      </div>
       <div class="card reveal">
         <div class="thumb">
           <span class="badge">SuperProfile</span>
